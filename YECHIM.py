@@ -8,7 +8,22 @@
 #     print(f"Salom {i}")
 # for i in range (2,101,2 ):
 #     print(i)
-ya = 0
-for i in range(1, 51):
-    is = ya += i
-print("1 dan 50 gacha bo'lgan sonlar yig'indisi:", ya)
+# ya = 0
+# for i in range(1, 51):
+#     ya = ya + i
+# print("1 dan 50 gacha bo'lgan sonlar yig'indisi:", ya)
+# matn = input("Matn kiriting: ")
+# uzunlik = 0
+
+# for belgi in matn:   
+#     uzunlik += 1     
+
+# print("Matn uzunligi:", uzunlik)
+sanoq = 0  # 3 ga bo‘linadigan sonlar soni
+
+for i in range(1, 51):      
+    if i % 3 == 0:          
+        print(i)            
+        sanoq += 1          
+
+print("Jami 3 ga bo'linadigan sonlar soni:", sanoq)
